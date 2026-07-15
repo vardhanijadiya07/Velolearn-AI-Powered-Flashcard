@@ -1,0 +1,1390 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{lmodern}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+\makeatother
+% Scale images if necessary, so that they will not overflow the page
+% margins by default, and it is still possible to overwrite the defaults
+% using explicit options in \includegraphics[width, height, ...]{}
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+% Set default figure placement to htbp
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+\usepackage[normalem]{ulem}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same} % disable monospaced font for URLs
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\hypertarget{abstract}{%
+\subsection{ABSTRACT}\label{abstract}}
+
+\begin{quote}
+\textbf{This project presents the development of an interactive
+Flashcard Learning System using HTML, CSS, and JavaScript. The system is
+designed to simplify concept revision by allowing users to flip digital
+cards, view answers, and navigate through multiple topics in an
+intuitive interface. HTML structures the card layout , CSS enhances the
+user experience through clean styling and smooth flip animations, and
+JavaScript manages dynamic content, user interactions, and card
+sequencing.}
+
+\textbf{The project demonstrates how core web technologies can be
+combined to create a lightweight, responsive, and engaging educational
+tool without external frameworks. The resulting application is
+customizable, easy to expand, and suitable for students and educators
+seeking an efficient digital learning aid.}
+
+\textbf{Overall, this work shows how simple front-end technologies can
+deliver a powerful self-learning platform that is both practical and
+enjoyable to use. The project concludes that interactive learning tools
+like these significantly enhance retention, encourage active
+participation, and offer a modern alternative to traditional study
+methods.}
+
+List of figures
+\end{quote}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.1653}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.6221}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.2126}}@{}}
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+FigureNo
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\begin{quote}
+FigureName
+\end{quote}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\begin{quote}
+PageNo.
+\end{quote}
+\end{minipage} \\
+\midrule()
+\endhead
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Figure 2.1
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+SDLC Life Cycle Diagram
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+15
+\end{quote}
+\end{minipage} \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Figure 2.2
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Incremental Model
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+17
+\end{quote}
+\end{minipage} \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Figure2.3
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+ER Diagram
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+21
+\end{quote}
+\end{minipage} \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Figure2.4
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+DFD Level 0
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+25
+\end{quote}
+\end{minipage} \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Figure 2.5
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+DFD Level 1
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+27
+\end{quote}
+\end{minipage} \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Figure 2.6
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+UseCase Diagram
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+29
+\end{quote}
+\end{minipage} \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Figure 2.7
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Sequence Diagram for Admin
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+31
+\end{quote}
+\end{minipage} \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Figure 2.8
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Sequence Diagram for User
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+32
+\end{quote}
+\end{minipage} \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Figure 2.9
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Activity Diagram for Admin
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+34
+\end{quote}
+\end{minipage} \\
+Figure 2.10 & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Activity Diagram for User
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+33
+\end{quote}
+\end{minipage} \\
+Figure 2.11 & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Class diagram
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+35
+\end{quote}
+\end{minipage} \\
+\bottomrule()
+\end{longtable}
+
+\begin{quote}
+\uline{INDEX}
+
+\uline{CHAPTER} \uline{TOPIC} \uline{PAGENO.} Chapter I INTRODUCTION ( )
+\end{quote}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  Motivation
+\item
+  Objective of Project
+\item
+  Applications or scope
+\item
+  Limitations
+\item
+  Summary
+\end{enumerate}
+
+\begin{quote}
+Chapter II METHODOLOGY ( )
+\end{quote}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  Software Development Life Cycle
+
+  \begin{enumerate}
+  \def\labelenumii{\arabic{enumii}.}
+  \item
+    Feasibility Study
+  \item
+    Requirement \&Analysis
+  \item
+    Design
+  \end{enumerate}
+\item
+  Overview of Methodology
+\item
+  Platform used in our project
+\item
+  Connectivity steps with local storage
+\item
+  Summary
+\end{enumerate}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.1843}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.6112}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.2044}}@{}}
+\toprule()
+\begin{minipage}[b]{\linewidth}\raggedright
+\begin{quote}
+ChapterV 5.1
+\end{quote}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\begin{quote}
+USERMANUAL
+
+Software Requirement
+\end{quote}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+( )
+\end{minipage} \\
+\midrule()
+\endhead
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+5.2
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Hardware Requirement
+\end{quote}
+\end{minipage} & \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+5.3
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Stepsto run project
+\end{quote}
+\end{minipage} & \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+ChapterVI 6.1
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+CONCLUSION\&FUTURESCOPE
+
+Conclusion
+\end{quote}
+\end{minipage} & ( ) \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+6.2
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Future Scope
+\end{quote}
+\end{minipage} & \\
+\bottomrule()
+\end{longtable}
+
+\begin{quote}
+CHAPTER I
+\end{quote}
+
+\hypertarget{introduction--}{%
+\subsubsection{Introduction: -}\label{introduction--}}
+
+\begin{quote}
+Motivation Objective of Project Application \& scope Limitations
+
+Summary
+\end{quote}
+
+\hypertarget{chapter-i-introduction}{%
+\section{Chapter I INTRODUCTION}\label{chapter-i-introduction}}
+
+\includegraphics[width=\textwidth,height=0.225in]{vertopal_a62f0b02ab384140b4addbde3627381f/media/image1.png}
+
+\begin{quote}
+In today's fast-paced learning environment, students and professionals
+are constantly searching for tools that make studying more efficient,
+organised, and engaging. Flashcards have always been one of the most
+powerful learning methods because they encourage \emph{active
+recall}---the process of retrieving information from memory rather than
+passively reading it. This technique significantly improves
+understanding, strengthens memory, and boosts long-term retention. A
+digital flashcard website makes this process even more effective by
+providing easy accessibility, smooth interaction, and the ability to
+revise anytime, anywhere without the limitations of physical cards. Such
+a platform supports learners in preparing for exams, interviews,
+competitive tests, language learning, and concept revision in a
+meaningful and time-saving way. This flashcard website is useful because
+it helps learners study more effectively by using active recall, one of
+the most proven techniques for improving memory. Instead of reading
+notes passively, users interact with digital flashcards that allow them
+to test their knowledge, flip cards to check answers, and revise
+concepts quickly. The website makes studying convenient, organised, and
+accessible from any device, making it especially helpful for students
+preparing for exams, competitive tests, language learning, or anyone who
+wants to remember information in a simple and engaging way.
+\end{quote}
+
+\hypertarget{motivation}{%
+\section{Motivation:}\label{motivation}}
+
+\begin{itemize}
+\item
+  \textbf{To make learning easier and more effective} by using
+  flashcards, a proven method that boosts memory through active recall.
+\item
+  \textbf{To provide a digital alternative} to traditional paper
+  flashcards, removing limitations like carrying physical cards, losing
+  them, or rewriting them.
+\item
+  To help students revise anytime, anywhere, using a simple and
+  accessible web application that works on different devices.
+\item
+  To create an engaging learning experience with interactive features
+  like card flipping, smooth transitions, and a clean UI.
+\item
+  \textbf{To build a practical project} that improves understanding of
+  HTML, CSS, and JavaScript through real-world application.
+\item
+  \textbf{To enhance productivity and organisation} by allowing learners
+  to manage information in a structured way.
+\item
+  \textbf{To develop a portfolio-worthy project} that showcases
+  front-end development skills to future employers or interviewers.
+\end{itemize}
+
+\hypertarget{objectives-of-project}{%
+\subsubsection{Objectives of project:}\label{objectives-of-project}}
+
+\begin{itemize}
+\item
+  \textbf{To develop an interactive flashcard platform} that allows
+  users to learn, revise, and test their knowledge using a simple
+  digital interface.
+\item
+  \textbf{To improve memory retention and understanding} by applying the
+  active recall technique through flip-based question and answer cards.
+\item
+  \textbf{To design a clean, responsive, and user-friendly layout} using
+  HTML, CSS, and JavaScript, ensuring smooth navigation and
+  accessibility on all devices.
+\item
+  \textbf{To organise study material in a structured way}, making it
+  easier for learners to focus, revise faster, and avoid the limitations
+  of physical flashcards.
+\item
+  \textbf{To provide a practical front-end development project} that
+  helps enhance skills in UI design, DOM manipulation, and web
+  interactivity.
+\end{itemize}
+
+\hypertarget{applications-scope-}{%
+\subsubsection{Applications \& Scope:-}\label{applications-scope-}}
+
+\begin{itemize}
+\item
+  Useful for students to revise concepts, definitions, formulas, and
+  exam topics.
+\item
+  Helpful for language learners to memorise vocabulary, meanings, and
+  grammar rules.
+\item
+  Can be used for interview preparation and remembering technical
+  concepts.
+\item
+  Supports professionals in recalling terms, processes, or training
+  content.
+\item
+  Works as a general study tool for anyone wanting to memorise
+  information quickly and efficiently.
+\end{itemize}
+
+\begin{quote}
+\textbf{Future Scope}
+\end{quote}
+
+\begin{itemize}
+\item
+  Adding user login to save and manage personal flashcard sets.
+\item
+  Integrating a database or localStorage to store cards permanently.
+\item
+  Introducing spaced-repetition algorithms for smarter revision.
+\item
+  Allowing users to create, edit, and delete custom flashcard decks.
+\item
+  Adding themes, dark mode, and improved UI animations.
+\item
+  Providing progress tracking and performance analytics.
+\end{itemize}
+
+\hypertarget{limitations-}{%
+\subsubsection{Limitations:-}\label{limitations-}}
+
+\begin{itemize}
+\item
+  Flashcards are not saved permanently unless storage or database
+  features are added.
+\item
+  Users cannot create or manage multiple card decks in the basic
+  version.
+\item
+  No progress tracking or performance analytics are available.
+\item
+  Limited to front-end functionality without advanced learning
+  algorithms.
+\item
+  Requires manual input of content, which may be time-consuming for
+  large topics.
+\item
+  Lacks offline support unless further enhancements are implemented.
+\end{itemize}
+
+\hypertarget{summary--}{%
+\subsubsection{Summary: -}\label{summary--}}
+
+\begin{quote}
+This project presents a simple yet effective flashcard web application
+designed to support efficient learning through active recall. Built
+using HTML, CSS, and JavaScript, the website provides an interactive
+interface where users can flip cards, review content, and revise topics
+in an organised manner. It offers a clean and responsive design that
+enhances usability across different devices. While the current version
+focuses on core functionality, it sets a strong foundation for future
+improvements such as saving cards, creating custom decks, adding
+spaced-repetition, and integrating user accounts. Overall, the project
+demonstrates practical front-end development skills while delivering a
+meaningful educational tool for learners.
+\end{quote}
+
+\hypertarget{chapter-ii}{%
+\subsubsection{Chapter II}\label{chapter-ii}}
+
+\begin{quote}
+\textbf{Methodology -}
+
+Software Development LifeCycle Feasibility Study
+
+Requirement \& Analysis Design (E-R \&DFD, UseCase) Overview of
+methodology Platform used in our Project
+
+Connectivity steps with local storage Summary
+\end{quote}
+
+\hypertarget{chapter-ii-methodology}{%
+\subsubsection{Chapter II Methodology}\label{chapter-ii-methodology}}
+
+\hypertarget{software-development-life-cycle-sdlc-}{%
+\subparagraph{Software Development Life Cycle
+(SDLC)-}\label{software-development-life-cycle-sdlc-}}
+
+\begin{quote}
+A software development life cycle (SDLC) model is a conceptual framework
+describing all activities in a software development project from
+planning to maintenance. This process is associated with several models,
+each including a variety of tasks and activities.
+
+SDLC provides a series of steps to be followed to design and develop a
+software product efficiently.
+\end{quote}
+
+\hypertarget{sdlc-frame-work-includes-the-following-steps--}{%
+\subparagraph{SDLC frame work includes the following steps
+:-}\label{sdlc-frame-work-includes-the-following-steps--}}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  \textbf{Planning:} -The most important parts of software development,
+  requirement gathering or requirement analysis are usually done by the
+  most skilled and experienced software engineers in the organization
+  .After the requirements are gathered from the client, as cope document
+  is created in which the scope of the project is determined and
+  documented.
+\item
+  \textbf{Design :-} In this third phase, the system and software design
+  documents are prepared as per the requirement specification document.
+  This helps define overall system architecture. This design phase
+  serves as input for the next phase of the model.
+\item
+  \textbf{Implementation :}- The software engineers start writing the
+  code according to the client\textquotesingle s requirements.
+\item
+  \textbf{Testing :-}This is the process of finding defects or bugs in
+  the created software.
+\item
+  \textbf{Deployment and maintenance :}- The software is deployed after
+  it has been approved for release.
+\item
+  \textbf{Maintaining :}- Software maintenance is done for future
+  reference. Software improvement and new requirements (change requests)
+  can take longer than the time needed to create the initial development
+  of the software.
+\end{enumerate}
+
+\hypertarget{block-diagram--}{%
+\subsubsection{Block diagram :-}\label{block-diagram--}}
+
+\includegraphics[width=3.82332in,height=2.4225in]{vertopal_a62f0b02ab384140b4addbde3627381f/media/image2.jpeg}
+
+\begin{quote}
+\textbf{Fig2.1 SDLC Life Cycle Diagram}
+\end{quote}
+
+\hypertarget{there-are-various-lifecycle-models-which-are-follows-as-}{%
+\subparagraph{There are various lifecycle models which are follows
+as-}\label{there-are-various-lifecycle-models-which-are-follows-as-}}
+
+\begin{itemize}
+\item
+  Waterfall model
+\item
+  Spiral model
+\item
+  Prototype model
+\item
+  Iterative model
+\item
+  Incremental model
+\end{itemize}
+
+\begin{quote}
+For our project, we used Incremental SDLC model which has been described
+below :-
+\end{quote}
+
+\hypertarget{incremental-model-}{%
+\paragraph{INCREMENTAL MODEL:-}\label{incremental-model-}}
+
+\begin{quote}
+Incremental Model is a process of software development where
+requirements divided into multiple standal one modules of the software
+development cycle. In this model, each module goes through the
+requirements, design, implementation and testing phases. Every
+subsequent release of the module adds function to the previous release.
+The process continues until the complete system achieved
+\end{quote}
+
+\hypertarget{characteristics-of-incremental-model--}{%
+\subparagraph{Characteristics of Incremental model:
+-}\label{characteristics-of-incremental-model--}}
+
+\begin{itemize}
+\item
+  Errors are easy to recognize.
+\item
+  Easier to test and debug.
+\item
+  More flexible.
+\item
+  Simple to manage risk because it handles during its iteration.
+\item
+  The Client gets important functionality yearly.
+\end{itemize}
+
+\hypertarget{block-diagram---1}{%
+\subparagraph{Block Diagram :-}\label{block-diagram---1}}
+
+\includegraphics[width=6.16798in,height=2.75in]{vertopal_a62f0b02ab384140b4addbde3627381f/media/image3.jpeg}
+
+\begin{quote}
+\textbf{Fig2.2Incrementalmodel}
+\end{quote}
+
+\hypertarget{why-incremental-model-is-used-for-flashcard-project}{%
+\subparagraph{Why Incremental Model is Used for Flashcard
+Project}\label{why-incremental-model-is-used-for-flashcard-project}}
+
+\begin{quote}
+The Flashcard Learning Website is a small but feature-rich project. It
+includes many parts like card design, flipping animation, multiple
+cards, navigation buttons, and optional features.
+\end{quote}
+
+\hypertarget{using-the-incremental-model-helps-because}{%
+\subparagraph{Using the Incremental Model helps
+because:}\label{using-the-incremental-model-helps-because}}
+
+\begin{itemize}
+\item
+  The project is built \textbf{gradually}, one feature at a time.
+\item
+  Each part can be \textbf{tested separately} before adding the next.
+\item
+  Errors are easy to identify and fix early.
+\item
+  You get a \textbf{working version} of the flashcard system at every
+  stage.
+\item
+  Time management becomes easier.
+\end{itemize}
+
+\hypertarget{requirement-analysis-}{%
+\subsubsection{Requirement \& analysis:-}\label{requirement-analysis-}}
+
+\begin{quote}
+There requirement gathering \& analysis is the most important and
+fundamental stage of the software requirement.
+
+In this stage the basic requirements of the system must be understood by
+the software engineer.
+
+The information domains,function, behavioural requirements of the system
+are understood.
+\end{quote}
+
+\hypertarget{types-of-requirements--1.}{%
+\subparagraph{Types of Requirements:-
+1.}\label{types-of-requirements--1.}}
+
+\begin{quote}
+\textbf{Functional Requirements}
+
+(These describe what the system should do)
+\end{quote}
+
+\begin{itemize}
+\item
+  The system should display flashcards with a question on the front and
+  an answer on the back.
+\item
+  The flashcard should flip when clicked or tapped.
+\item
+  The user should be able to move between multiple flashcards.
+\item
+  Navigation buttons such as \textbf{Next} and \textbf{Previous} should
+  be provided.
+\item
+  The system should load flashcards dynamically using JavaScript.
+\item
+  The flashcards should be organized in a clean and readable layout.
+\item
+  Optional: Provide the ability to create new flashcards.
+\item
+  Optional: Allow deleting or editing existing flashcards.
+\item
+  Optional: Provide category-based flashcards (e.g., Math, Science).
+\end{itemize}
+
+\hypertarget{non-functional-requirements}{%
+\subparagraph{Non-Functional
+Requirements}\label{non-functional-requirements}}
+
+\begin{quote}
+(These describe the quality of the system)
+\end{quote}
+
+\begin{itemize}
+\item
+  The website should have a clean and responsive design.
+\item
+  The flip animation must be smooth and visually appealing.
+\item
+  The system should work on all modern browsers.
+\item
+  The website should load quickly and perform efficiently.
+\item
+  The project must be lightweight since it uses only HTML, CSS, and JS.
+\item
+  The interface should be simple and user-friendly for all age groups.
+\item
+  The flashcards should display text clearly with good readability.
+\end{itemize}
+
+\hypertarget{e-r-diagram--}{%
+\subparagraph{E-R Diagram: -}\label{e-r-diagram--}}
+
+\begin{itemize}
+\item
+  An ER diagram is used to visually represent how data is stored and
+  connected in a system.
+\item
+  It identifies the main \textbf{entities} (important objects of the
+  system).
+\item
+  It lists the \textbf{attributes} (details) of each entity.
+\item
+  It shows the \textbf{relationships} between entities (how one entity
+  is linked to another).
+\item
+  ER diagrams help in planning the database or data structure before
+  building the project.
+\end{itemize}
+
+\includegraphics[width=6.35186in,height=2.96875in]{vertopal_a62f0b02ab384140b4addbde3627381f/media/image4.png}
+
+\begin{quote}
+\textbf{Fig 2.3: ER Diagram}
+
+\textbf{ERD Symbols -}
+\end{quote}
+
+\includegraphics[width=4.96473in,height=3.65in]{vertopal_a62f0b02ab384140b4addbde3627381f/media/image5.png}
+
+\hypertarget{dfd-data-flow-diagram}{%
+\subparagraph{DFD (Data Flow Diagram)}\label{dfd-data-flow-diagram}}
+
+\begin{quote}
+A \textbf{Data Flow Diagram (DFD)} is a graphical representation used in
+system analysis to show how data moves through a system.
+
+It illustrates:
+\end{quote}
+
+\begin{itemize}
+\item
+  Where data originates.
+\item
+  How data is processed.
+\item
+  Where it is stored.
+\item
+  Where it is sent.
+\end{itemize}
+
+\hypertarget{dfd-is-used-in-my-project}{%
+\subparagraph{DFD is Used in My
+Project}\label{dfd-is-used-in-my-project}}
+
+\begin{itemize}
+\item
+  Represent how flashcard data flows between the user, the app
+  interface, and storage.
+\item
+  Understand all processes such as add card, view card, edit card,
+  delete card, and store card.
+\item
+  Show how the system responds to user actions and where the data ends
+  up.
+\item
+  Help explain the project structure in a clear and professional manner
+  for documentation and viva.
+\end{itemize}
+
+\hypertarget{level-0-dfd--}{%
+\paragraph{LEVEL 0 DFD -}\label{level-0-dfd--}}
+
+System Name: Flashcard Web Application Description:
+
+\begin{quote}
+At Level 0, the Flashcard Web Application is shown as one main process
+that interacts with the user.
+
+The user provides inputs such as adding, viewing, editing, and flipping
+flashcards. The system processes these inputs and provides outputs such
+as displaying flashcards or confirmations.
+\end{quote}
+
+User Inputs:
+
+\begin{itemize}
+\item
+  \begin{quote}
+  Add Flashcard
+  \end{quote}
+\item
+  \begin{quote}
+  View Flashcard
+  \end{quote}
+\item
+  \begin{quote}
+  Edit Flashcard
+  \end{quote}
+\item
+  \begin{quote}
+  Delete Flashcard
+  \end{quote}
+\item
+  \begin{quote}
+  Flip Card (Question → Answer)
+  \end{quote}
+\item
+  \begin{quote}
+  Navigate (Next/Previous) \textbf{System Outputs:}
+  \end{quote}
+\item
+  \begin{quote}
+  Flashcard Display (Question/Answer)
+  \end{quote}
+\item
+  \begin{quote}
+  Flashcard Added Confirmation
+  \end{quote}
+\item
+  \begin{quote}
+  Flashcard Updated Confirmation
+  \end{quote}
+\item
+  \begin{quote}
+  Flashcard Deleted Confirmation
+  \end{quote}
+\item
+  \begin{quote}
+  Next/Previous Card Display
+  \end{quote}
+\end{itemize}
+
+\includegraphics[width=6.33118in,height=0.7in]{vertopal_a62f0b02ab384140b4addbde3627381f/media/image6.jpeg}
+
+\begin{quote}
+\textbf{Figure 2.4: DFD level 0}
+\end{quote}
+
+\hypertarget{level-1-dfd}{%
+\paragraph{LEVEL 1 DFD}\label{level-1-dfd}}
+
+\begin{quote}
+Level 1 breaks the system into 3 major processes and one data store.
+\end{quote}
+
+Processes in Level 1:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  \textbf{Create Flashcard}
+
+  \begin{itemize}
+  \item
+    User enters question \& answer.
+  \item
+    System validates and stores the data.
+  \item
+    Saved flashcard stored in \textbf{Flashcard Storage} (localStorage).
+  \item
+    System shows "Flashcard Added" confirmation.
+  \end{itemize}
+\item ~
+  Manage Flashcards (Edit/Delete)
+
+  \begin{itemize}
+  \item
+    User requests to edit or delete a flashcard.
+  \item
+    System fetches flashcard from storage.
+  \item
+    On edit: system updates flashcard data and saves changes.
+  \item
+    On delete: system removes the selected flashcard.
+  \item
+    System displays confirmation message.
+  \end{itemize}
+\item ~
+  View Flashcards
+
+  \begin{itemize}
+  \item
+    User selects to view flashcards.
+  \item
+    System retrieves flashcards from storage.
+  \item
+    Displays question side → flips to answer.
+  \item
+    Supports next/previous navigation.
+  \item
+    Sends updated display to user.
+  \end{itemize}
+\end{enumerate}
+
+\begin{quote}
+\includegraphics[width=6.35369in,height=4.81562in]{vertopal_a62f0b02ab384140b4addbde3627381f/media/image7.png}
+
+\textbf{Figure 2.5 :DFD level 1}
+\end{quote}
+
+Data Store in Level 1:
+
+\begin{quote}
+\textbf{Flashcard Storage (localStorage)}
+\end{quote}
+
+\begin{itemize}
+\item
+  Stores all flashcards (question and answer).
+\item
+  Used by all three processes to save and retrieve data.
+\end{itemize}
+
+\hypertarget{usecase-diagram--}{%
+\section{UseCase Diagram: -}\label{usecase-diagram--}}
+
+\begin{quote}
+Use case diagram represent the overall scenario of the system. A
+scenario is nothing but a sequence of steps describing iteration between
+a user and a system . Usecase represent the behaviour of the system.
+Typically, various functions are represented as use cases.
+\end{quote}
+
+Association: -
+
+\begin{quote}
+It identifies an interaction between actor and use cases.Each
+association represents a dialog.
+\end{quote}
+
+Include Relationship:-
+
+\begin{quote}
+Identifies are usable test usecase that is unconditionally required for
+execution of another use cases. The decision about when \& why to use
+the included use case is taken by the calling use case.
+\end{quote}
+
+Extend Relationship: -
+
+\begin{quote}
+Identifies are usable test usecase that conditionally interrupts the
+execution of another usecase by using its functionality.
+
+The decision of when the extending usecase should be used is taken by
+the extending usecase itself.Identifies inheritance relationships
+between actors or between use cases.
+\end{quote}
+
+\includegraphics[width=6.31335in,height=4.58125in]{vertopal_a62f0b02ab384140b4addbde3627381f/media/image8.png}
+
+\begin{quote}
+\textbf{Figure 2.6 : Usecase Diagram}
+
+The symbols that used in use case diagram are:-
+\end{quote}
+
+\includegraphics[width=6.34337in,height=4.45in]{vertopal_a62f0b02ab384140b4addbde3627381f/media/image9.png}
+
+Sequence Diagram:-
+
+\begin{quote}
+In the sequence diagram how the objects interact with the other objects
+is shown.There are sequences of events that are represented by a
+sequence diagram\textbf{.}
+
+\includegraphics[width=6.41893in,height=6.24062in]{vertopal_a62f0b02ab384140b4addbde3627381f/media/image10.png}
+
+\textbf{Figure 2.7: Sequence Diagram for Admin}
+
+\includegraphics[width=6.34291in,height=4.87187in]{vertopal_a62f0b02ab384140b4addbde3627381f/media/image11.png}
+
+\textbf{Figure 2.8: Sequence Diagram for User}
+\end{quote}
+
+Activity Diagram:-
+
+\begin{quote}
+The activity diagram is a graphical representation of representing the
+flow of interaction within specific scenarios. It is similar to a
+flowchart in which various activities that can be performed in the
+system are represented. This diagram must be read from top to bottom.
+
+\includegraphics[width=4.1811in,height=7.4375in]{vertopal_a62f0b02ab384140b4addbde3627381f/media/image12.png}
+
+\textbf{Figure 2.9: Activity Diagram for Admin}
+
+\includegraphics[width=3.91465in,height=7.42187in]{vertopal_a62f0b02ab384140b4addbde3627381f/media/image13.png}
+
+\textbf{Figure 2.10:Activity Diagram for user}
+\end{quote}
+
+\hypertarget{class-diagram-}{%
+\subparagraph{Class Diagram:-}\label{class-diagram-}}
+
+\begin{quote}
+A Class diagram is an illustration of the relationship and source code
+dependencies among classes in the Unified Modeling Language (UML) In
+this context, a class defines the methods and variables in an object,
+which is a specific entity in a program of the unit of code representing
+that entity.
+\end{quote}
+
+\includegraphics[width=4.77277in,height=3.82187in]{vertopal_a62f0b02ab384140b4addbde3627381f/media/image14.png}
+
+\begin{quote}
+\textbf{fig 2.11 class diagram}
+\end{quote}
+
+\hypertarget{methodology-overview--}{%
+\subparagraph{Methodology Overview :-}\label{methodology-overview--}}
+
+\begin{quote}
+The methodology for the Flashcard Website Project followed a systematic
+and structured development process, beginning with comprehensive
+requirements analysis to identify user needs, system features, and
+technical specifications. This was followed by detailed system design,
+where the overall architecture, database schema, and user interface
+layouts were planned to ensure functionality, scalability, and an
+intuitive user experience. The implementation phase involved developing
+both frontend and backend components, integrating core features such as
+flashcard creation, deck management, user authentication, and study
+modes. Rigorous testing---including unit, integration, and user
+acceptance testing---was conducted to verify system performance,
+reliability, and usability.
+
+Finally, the system was deployed to a suitable hosting environment, with
+ongoing maintenance and iterative enhancements planned to ensure
+long-term stability, improve performance, and support future feature
+expansion.
+\end{quote}
+
+\hypertarget{platform-used-in-our-project}{%
+\subparagraph{Platform Used in Our
+Project}\label{platform-used-in-our-project}}
+
+\begin{quote}
+The Flashcard Website project is developed using a web-based platform
+that ensures easy accessibility, scalability, and user-friendly
+interaction. The front-end of the system is designed using \textbf{HTML}
+for structure, \textbf{CSS} for styling and layout, and
+\textbf{JavaScript} for interactivity and dynamic features such as card
+flipping, animations, and real-time user responses. These technologies
+allow the website to run smoothly on all modern browsers without
+requiring any additional software installation. For data handling and
+storage, a lightweight local storage is integrated to store user
+information, flashcard sets, progress tracking, and performance records.
+The selected platform ensures cost-effectiveness, flexibility, and high
+performance, making it suitable for educational applications.
+
+\textbf{Connectivity Steps with Local Storage}
+
+The connectivity between the Flashcard Website and Local Storage is
+handled directly through JavaScript. When a user creates a flashcard,
+logs in, or updates learning progress, the data is captured through the
+user interface and stored in the browser using the \textbf{localStorage
+API}. The data is saved in the form of \textbf{key-value pairs},
+ensuring quick access and easy retrieval. Whenever the user revisits the
+website, the stored data is fetched from Local Storage and displayed
+instantly without any server communication. Any modifications such as
+editing flashcards, deleting content, or updating scores are immediately
+reflected by updating the stored values. This method ensures fast
+performance, data persistence, and smooth user experience.
+\end{quote}
+
+\hypertarget{summary}{%
+\subparagraph{Summary}\label{summary}}
+
+\begin{quote}
+The Flashcard Website project is an efficient and user-friendly digital
+learning platform developed using standard web technologies. By
+utilizing Local Storage instead of a traditional database, the system
+becomes faster, lightweight, and independent of server-side
+connectivity. Users can create, manage, and practice flashcards with
+their progress securely stored within the browser. The project promotes
+self-learning, improves memory retention, and provides an interactive
+educational environment. Overall, the system successfully delivers a
+simple, reliable, and effective web-based learning solution.
+\end{quote}
+
+\hypertarget{chapter-iii}{%
+\paragraph{CHAPTER III}\label{chapter-iii}}
+
+V User Manual:-
+
+\begin{quote}
+S/W Requirements H/W Requirements Step to run the project
+\end{quote}
+
+\hypertarget{chapter-iii-user-manual}{%
+\paragraph{CHAPTER III USER MANUAL}\label{chapter-iii-user-manual}}
+
+\begin{quote}
+The system should provide Help option in which how to operate the system
+should be
+
+explained.Also hard copy of this document should be given to the user in
+a booklet form.
+\end{quote}
+
+\hypertarget{sw-requirements-}{%
+\subparagraph{S/W Requirements:-}\label{sw-requirements-}}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  Database: sqlite
+\item
+  Technology: Python, HTML,CSS, javascript
+\item
+  OS: Windows 10 and above
+\item
+  IDE: Visual studio code
+\item
+  Web browsers: Mozilla, Firefox ,Google chrome ,Opera , Internet
+  Explorer ,etc.
+\end{enumerate}
+
+\hypertarget{hw-requirement}{%
+\subparagraph{H/W Requirement}\label{hw-requirement}}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  Processor: intel corei5 and ryzen 5
+\item
+  RAM:4 GB- 8GB
+\item
+  Harddisk : 500 MB or 1 GB
+\end{enumerate}
+
+\hypertarget{steps-to-run-the-project--}{%
+\subsubsection{Steps to run the project:
+-}\label{steps-to-run-the-project--}}
+
+\begin{quote}
+\textbf{There are many steps to run the project: - Step-1}: First of
+all, start the computer.
+
+\textbf{Step-2}: Now install python and vs code for coding.
+
+\textbf{Step-3}: download the flashcard project folder.
+
+\textbf{Step-4}: Open project directory in vscode.
+
+\textbf{Step-5}:In your terminal ,write command `python manage.py make
+migrations' and then `python manage.py migrate'.
+
+\textbf{Step-6:} open in browser like
+\href{http://127.0.0.1:5000/}{http://127.0.0.1:5000}
+
+\textbf{Step-7}: Run the project.
+
+\textbf{Step-8:} Now the Home Page will appear.
+
+\textbf{Step-9:} There you can login or sign in by using password.
+
+\textbf{Step-10}: After login of admin, default admin page will appear.
+
+\textbf{Step-11:} In this page there are many options through which
+admin can manage user, flashcards, topics, track student details etc.
+
+\textbf{Step-12:} for user too, it will appear home page and topic and
+flashcards details \textbf{Step- 13:} user can add flashcards, learn
+through quiz etc.
+\end{quote}
+
+\hypertarget{chapter-iv}{%
+\subsection{CHAPTER IV}\label{chapter-iv}}
+
+VI Conclusion and Future Scope:-
+
+\begin{quote}
+Conclusion Future Scope
+
+Flashcard Introduction
+\end{quote}
+
+\hypertarget{chapter-iv-conclusion-and-future-scope}{%
+\subsubsection{Chapter IV CONCLUSION AND FUTURE
+SCOPE}\label{chapter-iv-conclusion-and-future-scope}}
+
+\begin{quote}
+\textbf{Conclusion:-}
+
+The Flashcard Project is a simple and effective digital learning system
+designed to help students revise and memorize concepts efficiently. It
+stores questions and answers in a structured database and presents them
+in flashcard format, which encourages active recall and improves memory
+retention. The system allows users to organize flashcards by subjects or
+categories, making revision more systematic and time-saving. It supports
+self-paced learning and reduces dependency on physical notes, while its
+user-friendly design makes it easy for beginners to use. Overall, the
+project successfully meets its objective of providing a smart,
+organized, and engaging revision tool, with scope for future
+enhancements like progress tracking and reminders.
+\end{quote}
+
+\hypertarget{future-scope-}{%
+\subparagraph{Future Scope:-}\label{future-scope-}}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi})}
+\item
+  Progress tracking and performance analysis.
+\item
+  Smart reminders and revision notifications.
+\item
+  Quiz and timed test functionality
+\item
+  AI-based flashcard recommendations
+\item
+  Cloud storage and multi-device synchronization 6)Multimedia flashcards
+  (images, audio, videos). 7)Flashcard sharing and collaboration
+  feature.
+\end{enumerate}
+
+\begin{quote}
+8)Offline access for learning without internet.
+\end{quote}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi})}
+\item
+  \textbf{Quizlet} -- Flashcards \& Study Tools -- https://quizlet.com
+\item
+  \textbf{Anki} -- Spaced Repetition Flashcards --
+  https://apps.ankiweb.net
+\item
+  \textbf{Cram} -- Online Flashcard Maker --
+  https://\href{http://www.cram.com/}{www.cram.com}
+\item
+  \textbf{Education Corner} -- How Flashcards Improve Learning --
+  https://\href{http://www.educationcorner.com/flashcards-learning.html}{www.educationcorner.com/flashcards-learning.html}
+\item
+  \textbf{Go Conqr Flashcards} --
+  https://\href{http://www.goconqr.com/en/flashcards/}{www.goconqr.com/en/flashcards/}
+\end{enumerate}
+
+\begin{quote}
+\textbf{SDLC}: Software Development Life Cycle
+
+\textbf{UML}: Unified Modeling Language
+
+\textbf{DFD}: DataFlow Diagram
+
+\textbf{ERD}: Entity Relationship Diagram \textbf{HTML}: Hypertex
+tMarkup Language \textbf{CSS:} Cascading Style Sheet
+\textbf{JS}:JavaScript
+
+\textbf{OS}:Operating System
+
+\textbf{HTTP:}Hyper Text Transfer Protocol. \textbf{RAM:}Random Access
+Memory \textbf{GB}:Gigabyte
+
+\textbf{SQL}:Structured Query Language
+\end{quote}
+
+\hypertarget{student-1}{%
+\subparagraph{Student 1 :}\label{student-1}}
+
+\begin{quote}
+\textbf{Name}: Vardhani Jadiya \textbf{Address} :Burhanpur
+\textbf{Mobile no} :9303331700
+
+\textbf{Email Id:}
+\href{mailto:vardhanijadiya07@gmail.com}{\uline{vardhanijadiya07@gmail.com}}
+\end{quote}
+
+\hypertarget{student-2}{%
+\subparagraph{Student 2 :}\label{student-2}}
+
+\begin{quote}
+\textbf{Name}: Srushti Jangde \textbf{Address}: Burhanpur \textbf{Mobile
+no}:7828208442
+
+\textbf{Email Id}:
+\href{mailto:jangdesrushti@gmail.com}{\nolinkurl{jangdesrushti@gmail.com}}
+\end{quote}
+
+\hypertarget{student-3}{%
+\subparagraph{Student 3 :}\label{student-3}}
+
+\begin{quote}
+\textbf{Name} : Priya Mahajan \textbf{Address}: Burhanpur \textbf{Mobile
+no}:8103735534
+
+\textbf{Email Id}:
+\href{mailto:Priyamahajan1305@gmail.com}{\uline{Priyamahajan1305@gmail.com}}
+\end{quote}
+
+\hypertarget{guide-details}{%
+\paragraph{GUIDE DETAILS}\label{guide-details}}
+
+\hypertarget{guides-information}{%
+\subparagraph{Guide's Information}\label{guides-information}}
+
+\begin{quote}
+\textbf{Name:} Prof. Ayushi Malvi
+
+\textbf{Address:} Itwara, Burhanpur(M.P)
+
+\textbf{Mobile no:} 7987767728
+
+\textbf{Email Id :}
+\href{mailto:ayushimalvi05@gmail.com}{\nolinkurl{ayushimalvi05@gmail.com}}
+\end{quote}
+
+\end{document}

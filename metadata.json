@@ -1,0 +1,6 @@
+{
+  "name": "VeloLearn",
+  "description": "An intelligent active recall flashcard learning and spaced practice platform featuring a Leitner box schedule engine, analytics dashboard, AI-assisted card production, and admin moderations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
